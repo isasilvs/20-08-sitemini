@@ -1,5 +1,5 @@
 
-
+import style from "./Home.module.css"
 
 
 export default function Home(){
@@ -7,7 +7,7 @@ export default function Home(){
         <>
         
 
-        <h1>Página Home</h1>
+        <h1 className={style.h1}>Está é a página inicial do meu mini site</h1>
     
 
         </>
